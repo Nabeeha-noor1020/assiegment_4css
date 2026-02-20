@@ -1,0 +1,153 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+} 
+.parent{
+    width: 100vw;
+    height: 100vh;
+    background-color: rgb(206, 161, 105);
+    overflow: hidden;
+    font-family: Arial, sans-serif;
+    display: flex;
+}
+ .child1{
+    width: 250px;
+    height: 100vh;
+    background-color: #9843ba;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+    border:2px #a69b97 solid;
+} 
+ .child1 :hover{
+    background-color: rgb(7, 73, 73);
+    color: black;
+} 
+img {
+    width: 150px;
+    border-radius: 50%;
+    margin-bottom: 15px;
+}
+
+h1{
+     color: rgb(234, 238, 243);
+    font-size: larger;
+    font-weight: bold;
+    font-family: 'Times New Roman', Times, serif;
+}
+a{
+    text-decoration: none;
+    color: antiquewhite;
+    text-transform: uppercase;
+    
+} 
+ .child2{
+          padding-top: 50px;
+           width: 100%;
+   color: rgb(12, 12, 12);
+    background-color: #d1cdca;
+    text-align: center;                                                                                                                                                                                                                             
+ border: none;
+ overflow-y:auto;
+    outline: none
+}
+
+
+h2{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: bold;
+    font-size: 50px;
+    font-style: oblique;
+    text-align: left;
+    text-transform: uppercase;
+    padding-left: 30px;
+    text-decoration-line: underline;
+    color: #7f45c2;
+    text-shadow: 2px 2px 1px rgb(75, 72, 69);
+}
+
+.about{
+    width: 1000px;
+    height: 200px;
+    padding-left: 20px;
+    margin-bottom: 200px;
+    margin-top: 200px;
+}
+    .about p{
+        line-height: 30px;
+      word-spacing: 5px;
+   font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+ margin-top: 50px;}
+ .icons{
+    color: #4f1155;
+    
+ }
+    .Experience{
+  width: 1000px;
+    height: 200px;
+    padding-left: 20px;
+    margin-bottom: 200px;
+    margin-top: 200px;
+    }
+
+.Experience p{
+      line-height: 30px;
+      word-spacing: 5px;
+   font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+}
+.Experience p span{
+    color: #ba6543;
+    padding: 10px;
+}
+.Education{
+    width: 1000px;
+    height: 200px;
+    padding-left: 20px;
+   margin: 20OPX;}
+.Education p{
+    line-height: 30px;
+      word-spacing: 5px;
+   font-family: Georgia, 'Times New Roman', Times, serif;
+
+    }
+
+.Skills{
+width: 1000px;
+    height: 300px;
+    padding-left: 20px;
+   margin: 20OPX;}
+   .Skills ul{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 20px;
+    padding: 10px 10px 5px 5px;
+}
+
+.Interests{
+    width: 1000px;
+    height: 200px;
+    padding-left: 20px;
+   margin: 20OPX;
+
+}
+.Interests ol{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 20px;
+    padding: 10px 10px 5px 5px;
+}
+
+
+
+.Awards{
+    width: 1000px;
+    height: 200px;
+    padding-left: 20px;
+   margin: 20OPX;
+}
+ .Awards ul{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 20px;
+    padding: 10px 10px 5px 5px;
+}
